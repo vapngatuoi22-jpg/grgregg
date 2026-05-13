@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&family=Hanken+Grotesk:wght@400;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-h1: "Manrope", sans-serif;
+  --font-h2: "Manrope", sans-serif;
+  --font-h3: "Manrope", sans-serif;
+  --font-body: "Hanken Grotesk", sans-serif;
+  --font-label: "Hanken Grotesk", sans-serif;
+
+  --color-primary: #0050cd;
+  --color-primary-container: #0a66ff;
+  --color-on-primary-fixed-variant: #003fa5;
+  --color-secondary-container: #fb7800;
+  --color-on-surface: #0b1c30;
+  --color-on-surface-variant: #424655;
+  --color-surface-container-low: #eff4ff;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-bright: #f8f9ff;
+  --color-outline-variant: #c2c6d8;
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-xl border border-primary/10 shadow-[0_10px_30px_rgba(10,102,255,0.04)];
+  }
+  
+  .glowing-primary {
+    @apply shadow-[0_0_20px_rgba(10,102,255,0.3)];
+  }
+  
+  .glowing-accent {
+    @apply shadow-[0_0_20px_rgba(255,122,0,0.3)];
+  }
+
+  .timeline-line {
+    background: linear-gradient(to bottom, #0050cd 0%, #fb7800 100%);
+  }
+
+  .mesh-gradient-primary {
+    @apply bg-[#f8f9ff];
+    background-image: 
+        radial-gradient(at 0% 0%, rgba(10, 102, 255, 0.15) 0px, transparent 50%),
+        radial-gradient(at 100% 100%, rgba(251, 120, 0, 0.1) 0px, transparent 50%);
+  }
+}
